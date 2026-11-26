@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "terraform": {
+      "command": "terraform-mcp-server",
+      "args": ["stdio", "--toolsets=registry"],
+      "env": {
+        "TFE_TOKEN": "${TFE_TOKEN}"
+      },
+      "tools": ["*"]
+    }
+  }
+}
